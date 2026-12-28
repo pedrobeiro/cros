@@ -1,0 +1,62 @@
+{
+ "git_commit": "36e3ba5ed3aab9f346c7993f90f3dd965a0d4af0",
+ "frozen": {
+  "time_limit": 100.0,
+  "mip_gap": 0.01,
+  "seed": 0,
+  "routing_seconds": 5,
+  "strategy": "path_cheapest_arc_guided_local_search",
+  "D": 4,
+  "vG": 15.0,
+  "vA": 15.0,
+  "L": 1400.0,
+  "depot_node": 16
+ },
+ "args": {
+  "scenarios": "/home/pedro/projetos/TCC/cros/cenarios_cros_reta",
+  "methods": [
+   "unconstrained",
+   "direct",
+   "proposed"
+  ],
+  "radii": [
+   400,
+   500,
+   600,
+   800
+  ],
+  "out": "/home/pedro/projetos/TCC/pfc-wt/cros-complex/data/cros_runs_reta",
+  "time_limit": 100.0,
+  "threads": 16,
+  "only_block": 1,
+  "dry_run": false,
+  "resume": true,
+  "L": 1400.0,
+  "D": 4,
+  "vg": 15.0,
+  "va": 15.0,
+  "mip_gap": 0.01,
+  "gurobi_seed": 0,
+  "routing_seconds": 5,
+  "strategy": "path_cheapest_arc_guided_local_search",
+  "depot_node": "auto",
+  "depot_degree": "any",
+  "pattern": "cros_r*.json",
+  "check_only": false,
+  "encoding": "linear",
+  "posthoc_radius": 600.0,
+  "allow_no_filter": false,
+  "ugv_path_check": true,
+  "bound_cut": true,
+  "tight_bigm": true,
+  "panel": true,
+  "control": "/home/pedro/projetos/TCC/cros/instrucoes/CONTROLE",
+  "state": "/home/pedro/projetos/TCC/cros/instrucoes/campanha_estado.json",
+  "fake_worker_seconds": null,
+  "worker": null
+ },
+ "n_runs": 33,
+ "n_scenarios": 33,
+ "started": "2026-12-23T04:10:55.635116+00:00",
+ "comm_filter_available": true
+}

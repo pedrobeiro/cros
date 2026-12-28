@@ -1,0 +1,280 @@
+{
+    "schema_version": 1,
+    "created_at": "2026-12-24T09:13:20.876563+00:00",
+    "input_sha256": "ae8489f5cd4e979d8fd2fd5d46fe707e87098f8613f66da382dadd0a4e0cc9bd",
+    "parameters": {
+        "time_limit_seconds": 100.0,
+        "mip_gap": 0.01,
+        "seed": 0,
+        "threads": 16,
+        "feasibility_tol": 1e-08,
+        "int_feas_tol": 1e-08,
+        "log": false
+    },
+    "solver": {
+        "status": "TIME_LIMIT",
+        "status_code": 9,
+        "runtime": 104.31937289237976,
+        "solution_count": 4,
+        "objective": 744.3223960423124,
+        "lower_bound": 321.3778342537117,
+        "mip_gap": 0.5682276444152,
+        "baseline_makespan": 1283.9378353725447
+    },
+    "schedule": {
+        "visits": [
+            {
+                "event_id": "depot_start",
+                "arrival": 0.0,
+                "departure": 0.0,
+                "drone_id": null
+            },
+            {
+                "event_id": "route_9_b",
+                "arrival": 15.754618045535242,
+                "departure": 15.754618045535242,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_2_b",
+                "arrival": 34.34317351007081,
+                "departure": 34.34317351007081,
+                "drone_id": 1
+            },
+            {
+                "event_id": "route_2_a",
+                "arrival": 34.34317351007081,
+                "departure": 37.835905783094454,
+                "drone_id": 1
+            },
+            {
+                "event_id": "route_1_a",
+                "arrival": 48.24478563424334,
+                "departure": 48.24478563424334,
+                "drone_id": 1
+            },
+            {
+                "event_id": "route_9_a",
+                "arrival": 50.280882673364054,
+                "departure": 108.94582214663882,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_1_b",
+                "arrival": 155.43523684276113,
+                "departure": 155.43523684276113,
+                "drone_id": 1
+            },
+            {
+                "event_id": "route_10_b",
+                "arrival": 189.0056624022654,
+                "departure": 189.0056624022654,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_10_a",
+                "arrival": 232.5512802408494,
+                "departure": 273.7197361250997,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_8_b",
+                "arrival": 294.36678557402763,
+                "departure": 294.36678557402763,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_8_a",
+                "arrival": 297.9766449719778,
+                "departure": 302.9546348275954,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_4_b",
+                "arrival": 317.5592162556814,
+                "departure": 317.5592162556814,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_4_a",
+                "arrival": 317.5592162556814,
+                "departure": 329.06136584566457,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_5_b",
+                "arrival": 341.3196768414497,
+                "departure": 341.3196768414497,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_5_a",
+                "arrival": 341.3196768414497,
+                "departure": 346.69232251210167,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_6_b",
+                "arrival": 356.73760598783,
+                "departure": 356.73760598783,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_6_a",
+                "arrival": 356.73760598783,
+                "departure": 362.32104953475425,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_0_a",
+                "arrival": 416.9187789672957,
+                "departure": 416.9187789672957,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_0_b",
+                "arrival": 416.9187789672957,
+                "departure": 429.2807299908569,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_7_b",
+                "arrival": 484.1952833507718,
+                "departure": 484.1952833507718,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_7_a",
+                "arrival": 496.83120151675485,
+                "departure": 557.7677417806161,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_3_b",
+                "arrival": 610.5496280486798,
+                "departure": 610.5496280486798,
+                "drone_id": 0
+            },
+            {
+                "event_id": "route_3_a",
+                "arrival": 720.2996609367599,
+                "departure": 720.2996609367599,
+                "drone_id": 0
+            },
+            {
+                "event_id": "depot_end",
+                "arrival": 744.3223960423134,
+                "departure": 744.3223960423134,
+                "drone_id": null
+            }
+        ]
+    },
+    "report": {
+        "makespan": 744.3223960423134,
+        "ugv_travel_time": 540.2615484611651,
+        "ugv_wait_time": 204.06084758114818,
+        "uav_flight_time": 421.41333438866644,
+        "uav_ground_wait_time": 93.90565731942576,
+        "flights": [
+            {
+                "route_id": 2,
+                "drone_id": 1,
+                "launch_event": "route_2_b",
+                "recovery_event": "route_2_a",
+                "launch_time": 34.34317351007081,
+                "landing_time": 37.835905783094454,
+                "recovery_time": 37.835905783094454
+            },
+            {
+                "route_id": 9,
+                "drone_id": 0,
+                "launch_event": "route_9_b",
+                "recovery_event": "route_9_a",
+                "launch_time": 15.754618045535242,
+                "landing_time": 108.94582214663882,
+                "recovery_time": 108.94582214663882
+            },
+            {
+                "route_id": 1,
+                "drone_id": 1,
+                "launch_event": "route_1_a",
+                "recovery_event": "route_1_b",
+                "launch_time": 48.24478563424334,
+                "landing_time": 94.41783405634573,
+                "recovery_time": 155.43523684276113
+            },
+            {
+                "route_id": 10,
+                "drone_id": 0,
+                "launch_event": "route_10_b",
+                "recovery_event": "route_10_a",
+                "launch_time": 189.0056624022654,
+                "landing_time": 273.7197361250997,
+                "recovery_time": 273.7197361250997
+            },
+            {
+                "route_id": 8,
+                "drone_id": 0,
+                "launch_event": "route_8_b",
+                "recovery_event": "route_8_a",
+                "launch_time": 294.36678557402763,
+                "landing_time": 302.9546348275954,
+                "recovery_time": 302.9546348275954
+            },
+            {
+                "route_id": 4,
+                "drone_id": 0,
+                "launch_event": "route_4_b",
+                "recovery_event": "route_4_a",
+                "launch_time": 317.5592162556814,
+                "landing_time": 329.06136584566457,
+                "recovery_time": 329.06136584566457
+            },
+            {
+                "route_id": 5,
+                "drone_id": 0,
+                "launch_event": "route_5_b",
+                "recovery_event": "route_5_a",
+                "launch_time": 341.3196768414497,
+                "landing_time": 346.69232251210167,
+                "recovery_time": 346.69232251210167
+            },
+            {
+                "route_id": 6,
+                "drone_id": 0,
+                "launch_event": "route_6_b",
+                "recovery_event": "route_6_a",
+                "launch_time": 356.73760598783,
+                "landing_time": 362.32104953475425,
+                "recovery_time": 362.32104953475425
+            },
+            {
+                "route_id": 0,
+                "drone_id": 0,
+                "launch_event": "route_0_a",
+                "recovery_event": "route_0_b",
+                "launch_time": 416.9187789672957,
+                "landing_time": 429.2807299908569,
+                "recovery_time": 429.2807299908569
+            },
+            {
+                "route_id": 7,
+                "drone_id": 0,
+                "launch_event": "route_7_b",
+                "recovery_event": "route_7_a",
+                "launch_time": 484.1952833507718,
+                "landing_time": 557.7677417806161,
+                "recovery_time": 557.7677417806161
+            },
+            {
+                "route_id": 3,
+                "drone_id": 0,
+                "launch_event": "route_3_b",
+                "recovery_event": "route_3_a",
+                "launch_time": 610.5496280486798,
+                "landing_time": 687.4114064037495,
+                "recovery_time": 720.2996609367599
+            }
+        ]
+    }
+}

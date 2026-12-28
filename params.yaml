@@ -1,0 +1,96 @@
+schema_version: 1
+
+pipeline:
+  # routing | routing_experiments | full
+  mode: full
+
+scenario:
+  directory: data/scenarios
+  default_path: data/scenarios/baseline.json
+
+results:
+  directory: data/results
+
+workspace:
+  x_min: 0.0
+  x_max: 1000.0
+  y_min: 0.0
+  y_max: 1000.0
+
+editor:
+  snap_radius: 20.0
+  plot_margin: 5.0
+
+drone:
+  max_range: 1400.0
+
+routing:
+  # Opções:
+  # path_cheapest_arc
+  # savings
+  # parallel_cheapest_insertion
+  # path_cheapest_arc_guided_local_search
+  strategy: path_cheapest_arc_guided_local_search
+  distance_scale: 600
+  time_limit_seconds: 5
+
+  # Filtro de comunicacao na Fase 1 (usa comm.radius). Desligado por
+  # padrao: com false o roteamento e identico ao baseline.
+  comm_filter: false
+
+mission:
+  num_drones: 12
+  # Velocidades em unidades do mapa por segundo.
+  # Velocidades em unidades do mapa por segundo.
+  uav_speed: 20.0
+  ugv_speed: 50.0
+
+  # ID de um nó da estrada usado como depósito.
+  depot_node: 0
+
+  distance_unit: map_unit
+  time_unit: s
+
+allocation:
+  time_limit_seconds: 100.0
+  mip_gap: 0.01
+  seed: 0
+
+  # 0 deixa o Gurobi escolher automaticamente.
+  threads: 0
+
+  feasibility_tol: 1.0e-8
+  int_feas_tol: 1.0e-8
+  log: true
+
+comm:
+  # Restricao de comunicacao UAV-UGV (|UAV - UGV| <= radius durante o voo).
+  # Desligada por padrao: com enabled=false o baseline e reproduzido.
+  enabled: false
+  radius: 400.0
+  # hybrid: regiao estatica C_k + deslocamento direto; direct: so direto.
+  mode: hybrid
+  # legacy | linear (formulacao linear da A10; padrao legacy).
+  encoding: legacy
+  # A12 (padrao desligado): corte de voos diretos / big-M justo.
+  bound_cut: false
+  tight_bigm: false
+
+exports:
+  routing_plot: true
+  allocation_plots: true
+
+video:
+  # Usado no modo full. O vídeo é sempre gerado
+  # quando existe um cronograma viável.
+  speed: 20.0
+  fps: 30
+  height: 720
+
+experiments:
+  # Usado no modo routing_experiments.
+  # scenarios e strategies também aceitam "all".
+  scenarios: [baseline]
+  strategies: [path_cheapest_arc_guided_local_search]
+  max_ranges: [600, 800.0, 1000.0, 1200.0, 1400.0, 1600.0, 1800.0, 2000.0]
+  repetitions: 1

@@ -1,0 +1,41 @@
+[project]
+name = "tcc-artigo-base"
+version = "0.1.0"
+description = "Planejamento cooperativo UGV-UAV para roteamento, alocacao de tarefas e experimentos do PFC."
+readme = "README.md"
+authors = [
+    { name = "Pedro Beiro", email = "pbeiro@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "ffmpeg>=1.4",
+    "gurobipy==13.0.3",
+    "jupyter>=1.1.1",
+    "latex>=0.7.0",
+    "manim>=0.21.0",
+    "matplotlib>=3.7.5",
+    "numpy>=1.24.4",
+    "ortools>=9.12.4544",
+    "pyyaml>=6.0.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = [
+    "tcc_routing",
+    "tcc_task_allocation",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel",
+    "manim",
+    "pytest>=8.3.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
