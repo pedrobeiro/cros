@@ -2,6 +2,8 @@
 
 Código, cenários e execuções salvas da campanha de testes.
 
+Para entender o método, leia [COMO_FUNCIONA.md](COMO_FUNCIONA.md).
+
 ## Requisitos
 
 - [uv](https://docs.astral.sh/uv/) e Python 3.11 ou superior
